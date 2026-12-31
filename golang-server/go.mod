@@ -1,6 +1,6 @@
 module github.com/mendesbarreto/server-grpc-go
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/rs/zerolog v1.30.0
@@ -14,6 +14,6 @@ require (
 	github.com/mattn/go-isatty v0.0.19 // indirect
 	golang.org/x/net v0.12.0 // indirect
 	golang.org/x/sys v0.10.0 // indirect
-	golang.org/x/text v0.11.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20230711160842-782d3b101e98 // indirect
 )
